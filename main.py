@@ -29,4 +29,16 @@ def is_palindrome2(text: str) -> bool:
 
 for word in words:
     print(word, is_palindrome2(word))
+   
+
+
+# 3 Opcja z lista slow
+
+#words = ["kajak", "potop", "python"]
+
+def is_palindrome3(words):
+    for text in words:
+        print(text == text[::-1])
+
+is_palindrome3(["kajak", "potop", "python"])
 
